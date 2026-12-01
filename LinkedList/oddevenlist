@@ -26,3 +26,5 @@ class Solution {
 
 //Time Complexity: O(n) - where n is the number of nodes in the linked list. We traverse the list once.
 //Space Complexity: O(1) - We are using only a constant amount of extra space
+
+// this solution works by maintaining two pointers, one for odd indexed nodes and one for even indexed nodes. We rearrange the next pointers of the nodes to group all odd indexed nodes together followed by all even indexed nodes. Finally, we connect the end of the odd indexed list to the head of the even indexed list. 

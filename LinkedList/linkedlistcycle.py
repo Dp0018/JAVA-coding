@@ -70,4 +70,5 @@ else:
     
     ##time complexity is O(n) and space complexity is O(1)
     ##so, the overall time complexity is O(n) and space complexity is O(1)
+    ##space complexity is O(1) because we are not using any extra space, we are just using two pointers slow and fast.
     
